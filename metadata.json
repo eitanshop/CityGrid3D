@@ -1,0 +1,6 @@
+{
+  "name": "CityGrid 3D",
+  "description": "An interactive 3D city builder on a grid with automated traffic simulation, traffic lights, and dynamic road generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
